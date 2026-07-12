@@ -31,6 +31,8 @@ public class Main {
             //String input = scanner.nextLine();
             String input = scanner.nextLine().toUpperCase();
 
+            //TODO Let's get this party started!
+
 
             switch (input) {
                 case "D":
